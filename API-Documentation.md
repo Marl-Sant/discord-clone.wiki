@@ -113,6 +113,12 @@
 * URL: /api/users/:id/friends
 * Body: none
 
+## Delete a friend
+
+* Method: DELETE
+* URL: /api/users/:id/friends/:id
+* Body: none
+
 # Servers
 
 ## Get all servers
