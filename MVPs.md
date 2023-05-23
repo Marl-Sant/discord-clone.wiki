@@ -18,3 +18,6 @@
 # Direct Messages (PARTIAL CRUD)
 * Logged in users are able to create a message, update their message, or delete their message that they send directly to other users
 * Logged in users that receive messages will be able to view the content
+
+# Friends (PARTIAL CRUD)
+* Logged in users are able to add other logged in users to their friends list or remove them
